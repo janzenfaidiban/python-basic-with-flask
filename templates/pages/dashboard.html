@@ -1,0 +1,15 @@
+{% extends "layouts/main.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<h2>Dashboard</h2>
+
+<p>Selamat datang, <strong>{{ session.get('username') }}</strong> 👋</p>
+
+<ul>
+    <li>Login berhasil</li>
+    <li>Halaman ini hanya bisa diakses user login</li>
+    <li>Session aktif</li>
+</ul>
+{% endblock %}
